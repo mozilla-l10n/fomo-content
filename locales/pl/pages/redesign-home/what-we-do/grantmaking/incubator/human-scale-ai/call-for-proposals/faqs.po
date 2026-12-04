@@ -6,7 +6,6 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "Generated-By: Pontoon\n"
-"X-WagtailLocalize-TranslationID: ea6e084f-bdd4-47d7-a1c2-f7f70357497c\n"
 
 msgctxt "seo_title"
 msgid "Human-Scale AI: Call for proposals FAQs"
@@ -26,7 +25,7 @@ msgstr "Najczęściej zadawane pytania"
 
 msgctxt "hero_description"
 msgid "Last updated: November 16, 2026"
-msgstr ""
+msgstr "Ostatnia aktualizacja: 16 listopada 2026 r."
 
 msgctxt "body.71a07001-9208-4062-abcf-3c9a36d0a7dc"
 msgid "We update this FAQ regularly as new questions come in."
@@ -34,7 +33,7 @@ msgstr "Będziemy regularnie aktualizować tę sekcję FAQ w miarę pojawiania s
 
 msgctxt "body.71a07001-9208-4062-abcf-3c9a36d0a7dc"
 msgid "Interested applicants can also <a id=\"a1\">watch the recording of application information session</a>."
-msgstr ""
+msgstr "Zainteresowani kandydaci mogą też <a id=\"a1\">obejrzeć nagranie ze spotkania informacyjnego o naborze</a>."
 
 msgctxt "body.71a07001-9208-4062-abcf-3c9a36d0a7dc"
 msgid "If neither this FAQ nor the call for proposals answers your question, email us at"
@@ -116,11 +115,11 @@ msgstr ""
 
 msgctxt "body.a1c124fe-d59b-40f9-831b-38fddf8918ec.accordion_items.c97487d3-0163-4c07-bc9a-ea78007d0e68.title"
 msgid "Q: Can I get a copy of the application questions?"
-msgstr ""
+msgstr "Pyt.: Czy mogę otrzymać kopię pytań z wniosku?"
 
 msgctxt "body.a1c124fe-d59b-40f9-831b-38fddf8918ec.accordion_items.c97487d3-0163-4c07-bc9a-ea78007d0e68.content.39bdc2b5-44ff-459b-96fa-908c445175a5"
 msgid "You <a id=\"a1\">can preview the questions</a>. Applications are accepted only through the online application at <a id=\"a2\">mzl.la/humanscaleai</a>."
-msgstr ""
+msgstr "<a id=\"a1\">Pytania można wyświetlić w podglądzie</a>. Wnioski przyjmujemy wyłącznie za pośrednictwem formularza online dostępnego pod adresem <a id=\"a2\">mzl.la/humanscaleai</a>."
 
 msgctxt "body.a1c124fe-d59b-40f9-831b-38fddf8918ec.accordion_items.09b3335b-4bb2-4135-97bb-0b64d5cbc2f3.title"
 msgid "Is a project primarily grounded in philosophical reflection, academic exchange, cultural production, and community education—rather than technical development—eligible for this funding?"
@@ -176,35 +175,43 @@ msgstr ""
 
 msgctxt "body.a1c124fe-d59b-40f9-831b-38fddf8918ec.accordion_items.b7f03fed-597c-45ec-8473-1c8122b90144.title"
 msgid "What can the grant pay for? Can it cover overhead and/or indirect costs?"
-msgstr ""
+msgstr "Na co można przeznaczyć grant? Czy może pokryć koszty ogólne i/lub pośrednie?"
 
 msgctxt "body.a1c124fe-d59b-40f9-831b-38fddf8918ec.accordion_items.b7f03fed-597c-45ec-8473-1c8122b90144.content.c09ae5cd-ba49-41b5-b1d6-f5334b08f28f"
 msgid ""
 "You can use the grant funds for direct project costs, including personnel and founder time, contractors, compute, and API costs. Applicants will have the opportunity to submit a detailed budget "
 "during the full application stage."
 msgstr ""
+"Środki z grantu można wykorzystać na bezpośrednie koszty projektu, w tym wynagrodzenia i czas pracy założycieli, wykonawców, moc obliczeniową oraz koszty API. Na etapie składania pełnego wniosku "
+"kandydaci będą mogli przedstawić szczegółowy budżet."
 
 msgctxt "body.a1c124fe-d59b-40f9-831b-38fddf8918ec.accordion_items.b7f03fed-597c-45ec-8473-1c8122b90144.content.c09ae5cd-ba49-41b5-b1d6-f5334b08f28f"
 msgid "For grants made to organizations, we will typically allow the grant to pay for indirect costs up to 10%. You can find <a id=\"a1\">more information on our indirect costs policies here</a>."
 msgstr ""
+"W przypadku grantów przyznawanych organizacjom zazwyczaj zezwalamy na pokrycie z grantu kosztów pośrednich w wysokości do 10%. <a id=\"a1\">Więcej informacji o naszych zasadach dotyczących kosztów "
+"pośrednich znajdziesz tutaj</a>."
 
 msgctxt "body.a1c124fe-d59b-40f9-831b-38fddf8918ec.accordion_items.1b7f8512-793c-4068-aa44-f07c150d298c.title"
 msgid "Who owns the IP? What does “working in the open” mean? Do I need to open-source everything in the project?"
-msgstr ""
+msgstr "Do kogo należy własność intelektualna? Co oznacza „praca w otwarty sposób”? Czy muszę udostępnić na zasadach open source wszystko w ramach projektu?"
 
 msgctxt "body.a1c124fe-d59b-40f9-831b-38fddf8918ec.accordion_items.1b7f8512-793c-4068-aa44-f07c150d298c.content.fcefb1ed-2f63-41df-8e0a-f34a17fd647c"
 msgid "Grantees keep ownership of their IP. We ask you to work in the open as much as possible, which could mean open-source code, shared learnings, or other public resources."
 msgstr ""
+"Grantobiorcy zachowują prawa do swojej własności intelektualnej. Prosimy o pracę w otwarty sposób w jak największym stopniu, co może oznaczać kod open source, dzielenie się wnioskami lub inne "
+"publiczne udostępnianie zasobów."
 
 msgctxt "body.a1c124fe-d59b-40f9-831b-38fddf8918ec.accordion_items.52edfd26-1737-4d90-a82f-ee4439e55320.title"
 msgid "Can I submit more than one application if I have multiple projects?"
-msgstr ""
+msgstr "Czy mogę złożyć więcej niż jeden wniosek, jeśli mam kilka projektów?"
 
 msgctxt "body.a1c124fe-d59b-40f9-831b-38fddf8918ec.accordion_items.52edfd26-1737-4d90-a82f-ee4439e55320.content.1ea84a69-b41d-4512-a6ca-8c49ae827b09"
 msgid ""
 "Yes, but we strongly encourage you to submit only the project that best fits this call. Applicants who focus on one strong proposal tend to be the most successful. Larger institutions, such as "
 "universities, may submit more than one application as long as each project has a different lead or PI."
 msgstr ""
+"Tak, ale zdecydowanie zachęcamy do zgłoszenia tylko projektu, który najlepiej pasuje do tego naboru. Kandydaci skupiający się na jednej mocnej propozycji zwykle odnoszą największe sukcesy. Większe "
+"instytucje, takie jak uniwersytety, mogą złożyć więcej niż jeden wniosek, o ile każdy projekt ma innego kierownika lub głównego badacza (PI)."
 
 msgctxt "body.a1c124fe-d59b-40f9-831b-38fddf8918ec.accordion_items.8e73f419-e92d-4352-9cf1-b307f66f7340.title"
 msgid "Does my project need to use AI?  Can I just add an AI feature to my project in order to become eligible?"
@@ -235,7 +242,7 @@ msgstr ""
 
 msgctxt "body.a1c124fe-d59b-40f9-831b-38fddf8918ec.accordion_items.907f0f7c-e9bc-4f0b-ab87-3c7f465578e8.title"
 msgid "My project currently uses a frontier/commercial model. Can I apply if the grant would fund the move to smaller models?"
-msgstr ""
+msgstr "Mój projekt obecnie korzysta z modelu najnowszej generacji / komercyjnego. Czy mogę aplikować, jeśli grant sfinansuje przejście na mniejsze modele?"
 
 msgctxt "body.a1c124fe-d59b-40f9-831b-38fddf8918ec.accordion_items.907f0f7c-e9bc-4f0b-ab87-3c7f465578e8.content.a99f02c9-45a2-4a0f-91fe-9bc5677fbdc6"
 msgid ""
@@ -243,6 +250,9 @@ msgid ""
 "most efficient tools to solve the problems they’re tackling. We are expecting a high volume of applications for only seven slots so if your project doesn’t yet fit the Human-Scale criteria, you may "
 "want to consider waiting to apply in a future cycle."
 msgstr ""
+"Tak, możesz aplikować. Pamiętaj jednak, że największe szanse mają projekty, które potrafią przekonująco opowiedzieć, z jakich technologii korzystają i dlaczego są to najskuteczniejsze narzędzia do "
+"rozwiązania problemów, którymi się zajmują. Spodziewamy się dużej liczby wniosków na zaledwie siedem miejsc, więc jeśli Twój projekt nie spełnia jeszcze kryteriów zorientowania na człowieka, warto "
+"rozważyć aplikowanie w jednej z kolejnych edycji."
 
 msgctxt "body.1d29bf7d-92f2-455f-a204-742e583d1fdf"
 msgid "Application form-related questions"
@@ -382,11 +392,3 @@ msgstr "Nabór wniosków kończy się w piątek, 20 listopada 2026 r., o godzini
 msgctxt "body.08a568ae-8732-40d0-865b-d51c33406f27.items.5657cdc7-74bc-4050-808f-a1878f144f88.label"
 msgid "Dive back in"
 msgstr "Wróć do tematu"
-
-#~ msgctxt "search_description"
-#~ msgid "lorem-0x"
-#~ msgstr "lorem-0x"
-
-#~ msgctxt "hero_description"
-#~ msgid "Last updated: October 15, 2026"
-#~ msgstr "Ostatnia aktualizacja: 15 października 2026 r."
