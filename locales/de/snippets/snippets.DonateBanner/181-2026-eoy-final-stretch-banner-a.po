@@ -6,7 +6,6 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Pontoon\n"
-"X-WagtailLocalize-TranslationID: 39e4c14b-cb2f-4563-b0d2-79ed6118625f\n"
 
 msgctxt "title"
 msgid "Time is running out"
@@ -14,16 +13,8 @@ msgstr "Die Frist läuft ab …"
 
 msgctxt "subtitle"
 msgid "Donate by Dec 31 to back alternative, community-centered tech."
-msgstr "Spenden Sie bis zum 31. Dezember und fördern Sie alternative Technologien, die die Gemeinschaft in den Mittelpunkt stellen."
+msgstr "Spenden Sie bis 31. Dez. und fördern Sie Tech-Alternativen für Communitys."
 
 msgctxt "cta_button_text"
 msgid "Donate"
 msgstr "Spenden"
-
-#~ msgctxt "pencil_link.c1455dbf-e182-4019-9092-03454fe59229.label"
-#~ msgid "Support Mozilla"
-#~ msgstr "Mozilla unterstützen"
-
-#~ msgctxt "pencil_link.c1455dbf-e182-4019-9092-03454fe59229.relative_url"
-#~ msgid "?form=donate"
-#~ msgstr "?form=donate"
