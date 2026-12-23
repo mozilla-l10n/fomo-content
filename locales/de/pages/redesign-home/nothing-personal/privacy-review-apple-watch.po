@@ -1,0 +1,146 @@
+#
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-23 07:55:43.937155+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"X-WagtailLocalize-TranslationID: c22e55bb-f2c1-485d-a92e-ce295077886e\n"
+
+msgctxt "seo_title"
+msgid "Privacy Review: Apple Watch"
+msgstr ""
+
+msgctxt "search_description"
+msgid "The Apple Watch Series 11 collects sensitive health and location data. Our privacy review examines Apple's encryption, data practices and what you should know before wearing it."
+msgstr ""
+
+msgctxt "title"
+msgid "Privacy Review: Apple Watch"
+msgstr ""
+
+msgctxt "what_you_should_know_section.621d242b-ce89-4cf4-b644-908b541efa9e.trust_default_settings"
+msgid ""
+"Apple does something most health wearable providers don’t. They guarantee all of your Health data is encrypted locally on your device, and the encryption keys remain on your device. Apple cannot "
+"access the Health data that’s stored on your device, even if you back it up to the iCloud."
+msgstr ""
+
+msgctxt "what_you_should_know_section.621d242b-ce89-4cf4-b644-908b541efa9e.trust_default_settings"
+msgid "Apple asks you to opt into analytics and Location Services during onboarding."
+msgstr ""
+
+msgctxt "what_you_should_know_section.621d242b-ce89-4cf4-b644-908b541efa9e.trust_default_settings"
+msgid ""
+"All of your Health data is encrypted at rest and inaccessible by any app when the watch is locked with a passcode, Touch ID, or Face ID, but you can provide select access to some third parties to "
+"display health data on your lock screen."
+msgstr ""
+
+msgctxt "what_you_should_know_section.621d242b-ce89-4cf4-b644-908b541efa9e.what_personal_data_they_have"
+msgid ""
+"The Apple Watch only works with an Apple account. You’re locked into Apple’s data ecosystem by default. A wide range of data is captured by the watch itself including heart rate, blood oxygen, "
+"respiratory rate, wrist temperature, sleep stages, hormonal information, and ECG readings. GPS also logs your run routes. None of this information is shared with Apple."
+msgstr ""
+
+msgctxt "what_you_should_know_section.621d242b-ce89-4cf4-b644-908b541efa9e.what_personal_data_they_have"
+msgid "Siri captures a wide range of metadata that is kept. For example, the Apple watch automatically captures environmental sound measurements but Apple insists these are not saved."
+msgstr ""
+
+msgctxt "what_you_should_know_section.621d242b-ce89-4cf4-b644-908b541efa9e.track_record"
+msgid ""
+"Apple defended their user’s privacy rights against multiple attempted intrusions from law enforcement. Most recently, the company pulled the Advanced Data Protection feature from UK users altogether"
+" instead of complying with the UK government’s request to hand over E2E encryption keys."
+msgstr ""
+
+msgctxt "what_you_should_know_section.621d242b-ce89-4cf4-b644-908b541efa9e.track_record"
+msgid ""
+"They set a track record for privacy that is about as good as can be for a company of their size. That doesn’t mean they have a spotless record. Apple <a id=\"a1\">settled a class action</a> alleging"
+" that audio data accidentally captured by Siri by various Apple devices (including the Apple Watch) was sold to third-party advertisers for $95 million. While they haven’t admitted culpability, it’s"
+" not a great look."
+msgstr ""
+
+msgctxt "good_and_bad_section.aef18e81-0ae3-4e02-8f2f-e85bf3f58628.the_good"
+msgid "Apple implements broad E2E encryption that you don’t have to configure. Your health data, satellite SOS, and live emergency video are all encrypted by default."
+msgstr ""
+
+msgctxt "good_and_bad_section.aef18e81-0ae3-4e02-8f2f-e85bf3f58628.the_good"
+msgid "HealthKit data has a strict advertising ban attached to it. Any Health data you share to third party apps is strictly managed and requires explicit permission that you can revoke at any time."
+msgstr ""
+
+msgctxt "good_and_bad_section.aef18e81-0ae3-4e02-8f2f-e85bf3f58628.the_good"
+msgid ""
+"Apple’s <a id=\"a1\">legal policy</a> states that any health data you share with your healthcare providers will be securely stored “in accordance with the [...] (HIPAA) privacy and security "
+"standards”."
+msgstr ""
+
+msgctxt "good_and_bad_section.aef18e81-0ae3-4e02-8f2f-e85bf3f58628.the_bad"
+msgid ""
+"As with most wearables, the health data captured by your Apple Watch itself isn’t regulated by HIPAA unless it’s shared with a healthcare provider. Instead, your personal health records on the "
+"device are covered under the FTC’s Health Breach Notification Rule, which merely requires an entity that is not a healthcare provider to inform you in a timely manner if your data has leaked."
+msgstr ""
+
+msgctxt "good_and_bad_section.aef18e81-0ae3-4e02-8f2f-e85bf3f58628.the_bad"
+msgid "Siri retains request metadata including transcripts for up to two years even if you opt out of improvements."
+msgstr ""
+
+msgctxt "reduce_your_risks_section.d6231eab-8f3c-417a-a670-5db70ec684d3.content"
+msgid "Turn off Talk to Siri"
+msgstr ""
+
+msgctxt "reduce_your_risks_section.d6231eab-8f3c-417a-a670-5db70ec684d3.content"
+msgid ""
+"The most invasive feature of the Apple Watch is Talk to Siri, which constantly listens for an activation word. Apple claims this is performed entirely on-chip, but some Siri requests will cause "
+"network traffic to be sent back to Apple, and your metadata is processed by Apple regardless. Turning off Talk to Siri on your iPhone stops this feature being activated at all."
+msgstr ""
+
+msgctxt "reduce_your_risks_section.d6231eab-8f3c-417a-a670-5db70ec684d3.content"
+msgid "Submit a request to Apple to remove your data from Applebot"
+msgstr ""
+
+msgctxt "reduce_your_risks_section.d6231eab-8f3c-417a-a670-5db70ec684d3.content"
+msgid ""
+"While comparing the latest updates to Apple Health’s privacy policy (courtesy of the Berkman Klein Center’s <a id=\"a1\">Transparency Hub</a>), we noticed an additional paragraph outlining Apple’s "
+"use of publicly scraped data to power LLMs."
+msgstr ""
+
+msgctxt "reduce_your_risks_section.d6231eab-8f3c-417a-a670-5db70ec684d3.content"
+msgid ""
+"If you upload information about your health elsewhere on the internet, Apple could possibly capture it through their Applebot web-crawler which they use to gather the data used to power their "
+"foundational AI models. You can <a id=\"a1\">learn more about the feature</a>, as well as submit a request to remove any information from URLs you control."
+msgstr ""
+
+msgctxt "bottom_line_section.2f4f2afe-0965-4e1c-b338-ea1b08873880.content"
+msgid ""
+"The Apple Watch is actually one of the more privacy-conscious wearable devices we’ve reviewed. The fact that Apple implements true E2E encryption for the health data taken from your device is not "
+"something to be taken for granted."
+msgstr ""
+
+msgctxt "hero_image_alt_text"
+msgid "Image of an Apple Watch in front of a blue background"
+msgstr ""
+
+msgctxt "scoring"
+msgid "7/10"
+msgstr ""
+
+msgctxt "hours_tested"
+msgid "20"
+msgstr ""
+
+msgctxt "type_of_testing"
+msgid "Hands-on"
+msgstr ""
+
+msgctxt "byline"
+msgid "Reviewed by Sam Dawson"
+msgstr ""
+
+msgctxt "who_am_i"
+msgid ""
+"I’m a digital privacy and cybersecurity expert with over half a decade worth of experience reviewing privacy products. My research in academia included speculative execution attacks and AI-based "
+"hacking simulations. My privacy work appears in TechRadar, CNET, and ITPro, in addition to a previous stint at ProPrivacy as their in-house technical researcher for VPNs."
+msgstr ""
+
+msgctxt "lede_text"
+msgid ""
+"The Apple Watch Series 11 doubles as a health sensor. In addition to a heartbeat sensor which monitors bloodflow and stress levels, the Apple Watch also packs GPS, sleep tracking, cycle tracking, "
+"and hypertension notifications that flag signs of chronic high blood pressure over 30-day windows."
+msgstr ""

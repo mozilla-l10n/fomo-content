@@ -1,0 +1,186 @@
+#
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-23 07:56:15.841221+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"X-WagtailLocalize-TranslationID: 8feefe8f-aec5-43ca-a023-9ab9ad42a9b5\n"
+
+msgctxt "seo_title"
+msgid "Privacy Review: Samsung Watch"
+msgstr ""
+
+msgctxt "search_description"
+msgid "The Samsung Galaxy Watch 8 collects extensive health and personal data. Our privacy review examines Samsung's data-sharing practices, security track record and privacy risks."
+msgstr ""
+
+msgctxt "title"
+msgid "Privacy Review: Samsung Watch"
+msgstr ""
+
+msgctxt "what_you_should_know_section.bdd70d1b-3776-45c2-bddc-a795361d186c.trust_default_settings"
+msgid ""
+"When you boot the device up, you can choose to receive automatic updates or if you want to send diagnostic data from the device back to Samsung. Both of these options can be toggled separately."
+msgstr ""
+
+msgctxt "what_you_should_know_section.bdd70d1b-3776-45c2-bddc-a795361d186c.trust_default_settings"
+msgid ""
+"Precise geolocation is only collected with your permission and direct marketing requires opt-in consent. You can opt out of health-plan processing, although this disables some features in the app."
+msgstr ""
+
+msgctxt "what_you_should_know_section.bdd70d1b-3776-45c2-bddc-a795361d186c.trust_default_settings"
+msgid "\"Allow audio recording review\" is turned off by default, which allows Samsung to review your voice data to improve Bixby Voice. Samsung Health asks for permission for location processing."
+msgstr ""
+
+msgctxt "what_you_should_know_section.bdd70d1b-3776-45c2-bddc-a795361d186c.trust_default_settings"
+msgid "Samsung Health allows you to personalise on startup and get notifications for health promotions and marketing information but both of these are unticked by default."
+msgstr ""
+
+msgctxt "what_you_should_know_section.bdd70d1b-3776-45c2-bddc-a795361d186c.trust_default_settings"
+msgid "Backups are not saved to Samsung Cloud by default."
+msgstr ""
+
+msgctxt "what_you_should_know_section.bdd70d1b-3776-45c2-bddc-a795361d186c.what_personal_data_they_have"
+msgid ""
+"Using the BioActive sensor and Samsung Health, the watch can collect height, weight, heart rate, body fat, skeletal muscle, HRV, advanced glycation end-products, blood glucose, blood pressure, "
+"oxygen saturation, HbA1c, body temperature, antioxidant index, vascular load, mood, breathing, menstrual-cycle information, stress and sleep data, plus activity, exercise, steps, and food and water "
+"intake."
+msgstr ""
+
+msgctxt "what_you_should_know_section.bdd70d1b-3776-45c2-bddc-a795361d186c.what_personal_data_they_have"
+msgid ""
+"The Samsung Consumer Health Data Statement also points out that Samsung may collect reproductive or sexual health information, health conditions, diagnoses, medications, surgeries/procedures, and "
+"gender-affirming care information, as well as inferred or algorithmic data derived from non-health information."
+msgstr ""
+
+msgctxt "what_you_should_know_section.bdd70d1b-3776-45c2-bddc-a795361d186c.what_personal_data_they_have"
+msgid ""
+"The reason all of this is relevant is that some of the health data you log is combined with your Samsung account and cross-app activity for more relevant marketing using Samsung’s Customization "
+"Service. While the Customization Service is opt-in when you set up a Samsung phone, it’s not particularly clear what it does and you may have enabled it without realizing exactly how much "
+"information it gathers on you."
+msgstr ""
+
+msgctxt "what_you_should_know_section.bdd70d1b-3776-45c2-bddc-a795361d186c.what_personal_data_they_have"
+msgid ""
+"Samsung describes the Customization Service as a feature that can “provide you with customized services by predicting your desires and needs in a smart and intelligent manner”. The reality is that "
+"it monitors intimate details about your life like your call history, browsing history, and location data in order to serve you targeted ads more effectively."
+msgstr ""
+
+msgctxt "what_you_should_know_section.bdd70d1b-3776-45c2-bddc-a795361d186c.track_record"
+msgid ""
+"Samsung has a poor track record when it comes to data security as they’ve been the victim of several data breaches. In March 2022, the <a id=\"a1\">Lapsus$ extortion group breached Samsung</a> and "
+"leaked roughly 190GB of confidential data relating to Samsung’s device and security architecture."
+msgstr ""
+
+msgctxt "what_you_should_know_section.bdd70d1b-3776-45c2-bddc-a795361d186c.track_record"
+msgid ""
+"While this leak didn’t involve customer data, Samsung disclosed in September 2022 that <a id=\"a1\">US customer data was leaked the month beforehand</a> after an unauthorized third party gained "
+"access to Samsung’s internal systems. The exposed data included names, date of birth, and contact and demographic information. <a id=\"a2\">Research by TechCrunch</a> suggests that the extent of the"
+" leak could be far beyond what Samsung chose to release, and could have gone as far as exposing the precise location of user devices."
+msgstr ""
+
+msgctxt "good_and_bad_section.45605cb3-377a-4d3f-9862-ddaf9d1b7075.the_good"
+msgid ""
+"The Watch8 has strong on-device security thanks to Samsung Knox, which is Samsung’s proprietary anti-tampering system. It ensures that every Samsung device can attest that it’s running Samsung’s "
+"stock operating system. There’s also E2E encryption for Samsung Cloud backups, although this has to be turned on."
+msgstr ""
+
+msgctxt "good_and_bad_section.45605cb3-377a-4d3f-9862-ddaf9d1b7075.the_good"
+msgid "Samsung asks for granular, explicit permission on which apps can access your Samsung Health data."
+msgstr ""
+
+msgctxt "good_and_bad_section.45605cb3-377a-4d3f-9862-ddaf9d1b7075.the_good"
+msgid "On-device biometric data is walled off from Samsung. Your fingerprint, Bixby voiceprint, and face-clustering data are kept on-device and are never shared with a third-party."
+msgstr ""
+
+msgctxt "good_and_bad_section.45605cb3-377a-4d3f-9862-ddaf9d1b7075.the_good"
+msgid "Samsung’s AI-suggested replies to messages you receive are processed and generated on your phone."
+msgstr ""
+
+msgctxt "good_and_bad_section.45605cb3-377a-4d3f-9862-ddaf9d1b7075.the_bad"
+msgid ""
+"Samsung’s <a id=\"a1\">privacy policy</a> explicitly states that they may share your data with third-party ad networks if you opt-in during setup. Even if you don’t opt-in, Samsung devices will "
+"still serve you generic ads."
+msgstr ""
+
+msgctxt "good_and_bad_section.45605cb3-377a-4d3f-9862-ddaf9d1b7075.the_bad"
+msgid "Samsung may also use your personal data to train their AI models and there’s no obvious opt-out for this."
+msgstr ""
+
+msgctxt "good_and_bad_section.45605cb3-377a-4d3f-9862-ddaf9d1b7075.the_bad"
+msgid "Trying to get an accurate view of Samsung’s privacy policy across several different policies is confusing and hard to nail down exactly where your privacy rights lie."
+msgstr ""
+
+msgctxt "good_and_bad_section.45605cb3-377a-4d3f-9862-ddaf9d1b7075.the_bad"
+msgid ""
+"Samsung also seems to be cutting back on their privacy claims. Using the Berkman Klein Center’s <a id=\"a1\">Transparency Hub</a> tool, we spotted that Samsung walked back a statement that they "
+"would ensure any defective devices sent back to Samsung for repair “are wiped of personal information before such devices are analyzed”. Their most recent privacy policy no longer asserts this is "
+"the case."
+msgstr ""
+
+msgctxt "reduce_your_risks_section.a31e7eba-ad8f-43c6-b846-8648bcee5e18.content"
+msgid "Audit Your Samsung Account"
+msgstr ""
+
+msgctxt "reduce_your_risks_section.a31e7eba-ad8f-43c6-b846-8648bcee5e18.content"
+msgid ""
+"You may be surprised exactly how much Samsung knows about you. Your Samsung account has a “Customization Service” that stores data on your activities, interests, frequently visited places, sleep "
+"patterns, commute times, the apps you use, and the events you’ve added to your calendar. Although Samsung anonymizes this information before other apps use it, you may be uncomfortable with some of "
+"it being recorded."
+msgstr ""
+
+msgctxt "reduce_your_risks_section.a31e7eba-ad8f-43c6-b846-8648bcee5e18.content"
+msgid ""
+"To erase your personal data from the Customization Service, you need to visit the Samsung Privacy website, log in with your account, then head to “My Data” and click “Deletion”, then follow the "
+"prompts."
+msgstr ""
+
+msgctxt "reduce_your_risks_section.a31e7eba-ad8f-43c6-b846-8648bcee5e18.content"
+msgid "Turn off Remote Connection"
+msgstr ""
+
+msgctxt "reduce_your_risks_section.a31e7eba-ad8f-43c6-b846-8648bcee5e18.content"
+msgid "Remote connection is on by default, which syncs data between your phone and watch over Wi-Fi or your watch's mobile network using <a id=\"a1\">Google’s cloud servers</a> as an intermediary."
+msgstr ""
+
+msgctxt "reduce_your_risks_section.a31e7eba-ad8f-43c6-b846-8648bcee5e18.content"
+msgid "You can turn it off by going to the Galaxy Wearable app, going to Watch Settings, then Advanced Settings, and finally turn Remote Connection off using the checkbox."
+msgstr ""
+
+msgctxt "bottom_line_section.2fb9d1a2-f951-46c8-b9c8-3e822b98631b.content"
+msgid ""
+"The Samsung Watch 8 exists inside a data-collection ecosystem that gives Google a run for their money in terms of information surveillance. The Watch8 is not platform agnostic, either. It only works"
+" with recent generation Samsung Galaxy phones, so if you’re running another Android variant phone you’re out of luck."
+msgstr ""
+
+msgctxt "hero_image_alt_text"
+msgid "Image of Samsung Watch in front of blue background"
+msgstr ""
+
+msgctxt "scoring"
+msgid "3/10"
+msgstr ""
+
+msgctxt "hours_tested"
+msgid "20"
+msgstr ""
+
+msgctxt "type_of_testing"
+msgid "Hands-on"
+msgstr ""
+
+msgctxt "byline"
+msgid "Reviewed by Sam Dawson"
+msgstr ""
+
+msgctxt "who_am_i"
+msgid ""
+"I’m a digital privacy and cybersecurity expert with over half a decade worth of experience reviewing privacy products. My research in academia included speculative execution attacks and AI-based "
+"hacking simulations. My privacy work appears in TechRadar, CNET, and ITPro, in addition to a previous stint at ProPrivacy as their in-house technical researcher for VPNs."
+msgstr ""
+
+msgctxt "lede_text"
+msgid ""
+"The Samsung Watch 8 integrates health wearable tech, on-board AI, and smartphone features into a single watch-shaped device that syncs up to your Samsung Galaxy. It’s designed to be a replacement for your phone’s basic communication capabilities while also providing insight into your daily health metrics.\r"
+"<br/> <br/>While the Watch 8 is certainly capable, we’re not confident in Samsung’s overall approach to privacy."
+msgstr ""
