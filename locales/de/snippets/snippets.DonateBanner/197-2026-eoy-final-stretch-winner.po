@@ -13,9 +13,13 @@ msgid "Time is running out"
 msgstr "Die Frist läuft ab …"
 
 msgctxt "subtitle"
-msgid "Donate by Dec 31 to back alternative, community-centered tech."
-msgstr "Spenden Sie bis 31. Dez. und fördern Sie Tech-Alternativen für Communitys."
+msgid "Donate by midnight to back alternative, community-centered tech."
+msgstr "Spenden Sie bis Mitternacht und fördern Sie Tech-Alternativen für Communitys."
 
 msgctxt "cta_button_text"
 msgid "Donate"
 msgstr "Spenden"
+
+#~ msgctxt "subtitle"
+#~ msgid "Donate by Dec 31 to back alternative, community-centered tech."
+#~ msgstr "Spenden Sie bis 31. Dez. und fördern Sie Tech-Alternativen für Communitys."
